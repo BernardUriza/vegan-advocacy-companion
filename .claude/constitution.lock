@@ -43,12 +43,12 @@ tree = "sha256:1bc0d620d515e54a69459f457194d29f273afcf083b2c2d9ee2375c3cccbfbac"
 rules = true
 
 [lock]
-canonical_sha256 = "95f493cc7b05c4dcc1db7ad743b1de946f28614f7370921f3767c48d6f143a6a"
+canonical_sha256 = "d564f8604f14c26bbd0bd7b807c8a34daac91c16a369b31aee19f32d920b8049"
 
 [[overlay]]
 id = "bernard"
 layer = "personal"
 scope = "machine-only"
 repo = "https://github.com/BernardUriza/constitution-bernard.git"
-rev = "278cd8b9842be208251f22a5b06dd68553226b0f"
-tree = "sha256:cd0a0583b15f2e88101a51a98a4e4ee97efeb861623477a34a5a6a1e0f8ad379"
+rev = "0fafdab0f8e5d72e4bedd12537a9a85e307e12f6"
+tree = "sha256:5444eabfa22df0ac9c038c054581e3e3dc4adf4d0cb60e15dc55d0f0ed404cd6"
